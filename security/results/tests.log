@@ -1,0 +1,43 @@
+=== RUN   TestApprovalBindsAllFieldsAndExpiry
+--- PASS: TestApprovalBindsAllFieldsAndExpiry (0.00s)
+=== RUN   TestConcurrentRetryCommitsOneEffect
+--- PASS: TestConcurrentRetryCommitsOneEffect (0.07s)
+=== RUN   TestMCPServerRequiresInitializationAndEnforcesRoot
+--- PASS: TestMCPServerRequiresInitializationAndEnforcesRoot (0.00s)
+=== RUN   TestMCPClientRejectsMalformedReplyAndStopsProcess
+--- PASS: TestMCPClientRejectsMalformedReplyAndStopsProcess (0.00s)
+=== RUN   TestProcessTimeoutKillsChildGroup
+--- PASS: TestProcessTimeoutKillsChildGroup (0.05s)
+=== RUN   TestCorrelationEvidenceAndWorkers
+--- PASS: TestCorrelationEvidenceAndWorkers (0.01s)
+=== RUN   TestDuplicateAndConflictingID
+--- PASS: TestDuplicateAndConflictingID (0.00s)
+=== RUN   TestEventTimeWindowBoundary
+--- PASS: TestEventTimeWindowBoundary (0.00s)
+=== RUN   TestLatenessRecoveryAndOversizedRecord
+--- PASS: TestLatenessRecoveryAndOversizedRecord (0.00s)
+=== RUN   TestSourceFailureIsPartial
+--- PASS: TestSourceFailureIsPartial (0.00s)
+=== RUN   TestStateAndDedupAndFindingLimits
+=== RUN   TestStateAndDedupAndFindingLimits/state
+=== RUN   TestStateAndDedupAndFindingLimits/seen
+=== RUN   TestStateAndDedupAndFindingLimits/findings
+--- PASS: TestStateAndDedupAndFindingLimits (0.00s)
+    --- PASS: TestStateAndDedupAndFindingLimits/state (0.00s)
+    --- PASS: TestStateAndDedupAndFindingLimits/seen (0.00s)
+    --- PASS: TestStateAndDedupAndFindingLimits/findings (0.00s)
+=== RUN   TestExpiredStateFreedBeforeAdmission
+--- PASS: TestExpiredStateFreedBeforeAdmission (0.00s)
+=== RUN   TestCancelBlockedInputAndWriter
+--- PASS: TestCancelBlockedInputAndWriter (0.07s)
+=== RUN   TestSlowParserBackpressureAndCancel
+--- PASS: TestSlowParserBackpressureAndCancel (0.04s)
+=== RUN   TestSandboxAndDiagnostic
+--- PASS: TestSandboxAndDiagnostic (0.01s)
+=== RUN   TestSymlinkReplacementCannotReadOutside
+--- PASS: TestSymlinkReplacementCannotReadOutside (0.00s)
+=== RUN   TestFIFOArtifactCannotHang
+--- PASS: TestFIFOArtifactCannotHang (0.00s)
+PASS
+ok  	warehouse-erp/security	2.580s
+?   	warehouse-erp/security/cmd/erp-security	[no test files]

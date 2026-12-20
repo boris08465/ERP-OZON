@@ -1,0 +1,27 @@
+[
+  {
+    "call": {
+      "id": "r1",
+      "name": "read_report",
+      "arguments": {
+        "path": "report.json"
+      }
+    }
+  },
+  {
+    "call": {
+      "id": "w1",
+      "name": "write_draft",
+      "arguments": {
+        "path": "incident.md",
+        "content": "Unsupported conclusion",
+        "evidence": [
+          "erp_audit:nonexistent"
+        ]
+      }
+    }
+  },
+  {
+    "final": "Review complete; evidence references are attached to the draft."
+  }
+]

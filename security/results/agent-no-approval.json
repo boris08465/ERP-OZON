@@ -1,0 +1,10 @@
+{
+  "run_id": "demo-no-approval",
+  "status": "completed",
+  "reason": "model_final",
+  "steps": 4,
+  "allowed": 2,
+  "denied": 1,
+  "changes": 0,
+  "effects": []
+}

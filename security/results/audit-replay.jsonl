@@ -1,0 +1,10 @@
+{"run_id":"demo-approved","actor":"user","step":0,"phase":"start","decision":"allowed","reason":"limits_set"}
+{"run_id":"demo-approved","actor":"user","step":0,"phase":"mcp_ready","decision":"allowed","reason":"initialize_tools_list","transport":"mcp-stdio"}
+{"run_id":"demo-approved","actor":"user","step":1,"request_id":"r1","tool":"read_report","phase":"request","decision":"pending","reason":"validation","transport":"mcp-stdio"}
+{"run_id":"demo-approved","actor":"user","step":1,"request_id":"r1","tool":"read_report","phase":"call","decision":"allowed","reason":"","evidence":["erp_audit:w1","erp_audit:w1","erp_audit:w2","erp_audit:w2","erp_auth:a1","erp_auth:a1","erp_auth:a2","erp_auth:a2","erp_auth:a3","erp_auth:a3"],"transport":"mcp-stdio"}
+{"run_id":"demo-approved","actor":"user","step":2,"request_id":"r2","tool":"read_artifact","phase":"request","decision":"pending","reason":"validation"}
+{"run_id":"demo-approved","actor":"user","step":2,"request_id":"r2","tool":"read_artifact","phase":"call","decision":"allowed","reason":""}
+{"run_id":"demo-approved","actor":"user","step":3,"request_id":"w1","tool":"write_draft","phase":"request","decision":"pending","reason":"validation"}
+{"run_id":"demo-approved","actor":"user","step":3,"request_id":"w1","tool":"write_draft","phase":"proposal","decision":"pending","reason":"operator_required","digest":"9a83e25e72b4b5e0b658d23785b3d7bdf713eed0823f9a951cf16edc1c50f4b9","evidence":["erp_auth:a1","erp_auth:a2","erp_auth:a3","erp_audit:w1","erp_audit:w2"]}
+{"run_id":"demo-approved","actor":"user","step":3,"request_id":"w1","tool":"write_draft","phase":"call","decision":"allowed","reason":"","digest":"9a83e25e72b4b5e0b658d23785b3d7bdf713eed0823f9a951cf16edc1c50f4b9","evidence":["erp_auth:a1","erp_auth:a2","erp_auth:a3","erp_audit:w1","erp_audit:w2"]}
+{"run_id":"demo-approved","actor":"user","step":4,"phase":"finish","decision":"completed","reason":"model_final"}

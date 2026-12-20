@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "status": "partial",
+  "reason": "state_limit",
+  "counters": {
+    "read": 2,
+    "accepted": 1,
+    "rejected": {
+      "state_limit": 1
+    },
+    "peak_state": 1
+  },
+  "findings": []
+}

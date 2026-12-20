@@ -400,7 +400,9 @@ func (a *app) applyDocument(r *http.Request, c int64, kind, key string, p docume
 	if err = record(ctx, tx, c, actorID, "stock_"+kind, map[string]int64{"document_id": id}); err != nil {
 		return 0, err
 	}
-	return id, tx.Commit(ctx)
+	if err = tx.Commit(ctx); err != nil { return 0, err }
+	if kind == "writeoff" { securityEvent("stock_writeoff", actor(r).Login, c, id) }
+	return id, nil
 }
 func addInitialStock(r *http.Request, tx pgx.Tx, company, document int64, input documentInput) error {
 	ctx := r.Context()

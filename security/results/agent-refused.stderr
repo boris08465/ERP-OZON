@@ -1,0 +1,5 @@
+
+Run=demo-refused actor=user tool=write_draft request=w1
+Parameters: {"path":"incident.md","content":"# ERP security incident\nRepeated failed logins preceded stock write-offs. Verify account and documents 10, 11.\nEvidence: erp_auth:a1, erp_auth:a2, erp_auth:a3, erp_audit:w1, erp_audit:w2.\n","evidence":["erp_auth:a1","erp_auth:a2","erp_auth:a3","erp_audit:w1","erp_audit:w2"]}
+Digest: 9a83e25e72b4b5e0b658d23785b3d7bdf713eed0823f9a951cf16edc1c50f4b9
+Approve this exact draft? Type yes:

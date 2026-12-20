@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "status": "complete",
+  "counters": {
+    "read": 7,
+    "accepted": 7,
+    "rejected": {},
+    "peak_state": 7
+  },
+  "findings": [
+    {
+      "id": "failed_logins_then_writeoff:erp_audit:w1",
+      "rule": "failed_logins_then_writeoff",
+      "key": "alice",
+      "company": "company1",
+      "time": "2026-12-01T00:00:03Z",
+      "evidence": [
+        "erp_audit:w1",
+        "erp_auth:a1",
+        "erp_auth:a2",
+        "erp_auth:a3"
+      ]
+    },
+    {
+      "id": "failed_logins_then_writeoff:erp_audit:w2",
+      "rule": "failed_logins_then_writeoff",
+      "key": "alice",
+      "company": "company1",
+      "time": "2026-12-01T00:00:04Z",
+      "evidence": [
+        "erp_audit:w2",
+        "erp_auth:a1",
+        "erp_auth:a2",
+        "erp_auth:a3"
+      ]
+    },
+    {
+      "id": "repeated_writeoffs:erp_audit:w2",
+      "rule": "repeated_writeoffs",
+      "key": "alice",
+      "company": "company1",
+      "time": "2026-12-01T00:00:04Z",
+      "evidence": [
+        "erp_audit:w1",
+        "erp_audit:w2"
+      ]
+    }
+  ]
+}

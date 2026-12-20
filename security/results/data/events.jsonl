@@ -1,0 +1,7 @@
+{"source":"erp_auth","id":"a1","time":"2026-12-01T00:00:00Z","type":"login_failed","key":"alice"}
+{"source":"erp_auth","id":"a2","time":"2026-12-01T00:00:01Z","type":"login_failed","key":"alice"}
+{"source":"erp_auth","id":"a3","time":"2026-12-01T00:00:02Z","type":"login_failed","key":"alice"}
+{"source":"erp_audit","id":"w1","time":"2026-12-01T00:00:03Z","type":"stock_writeoff","key":"alice","company":"company1","document":"10"}
+{"source":"erp_audit","id":"w2","time":"2026-12-01T00:00:04Z","type":"stock_writeoff","key":"alice","company":"company1","document":"11"}
+{"source":"erp_auth","id":"b1","time":"2026-12-01T00:00:01Z","type":"login_failed","key":"bob"}
+{"source":"erp_audit","id":"b2","time":"2026-12-01T00:00:04Z","type":"stock_writeoff","key":"bob","company":"company2","document":"12"}

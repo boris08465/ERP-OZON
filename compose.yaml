@@ -20,6 +20,7 @@ services:
       ERP_ADMIN_LOGIN: ${ERP_ADMIN_LOGIN:-admin}
       ERP_ADMIN_PASSWORD: ${ERP_ADMIN_PASSWORD:?Set ERP_ADMIN_PASSWORD in .env}
       ALLOW_HTTP: "1"
+      SECURITY_EVENTS_FILE: ${SECURITY_EVENTS_FILE:-}
     ports:
       - "127.0.0.1:${ERP_PORT:-8080}:8080"
     depends_on:

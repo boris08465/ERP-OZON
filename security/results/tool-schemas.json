@@ -1,0 +1,203 @@
+{
+  "read_artifact": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 240,
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "type": "object"
+    },
+    "output": {
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "untrusted": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "path",
+        "text",
+        "untrusted"
+      ],
+      "type": "object"
+    }
+  },
+  "read_report": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 240,
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "counters": {
+          "additionalProperties": false,
+          "properties": {
+            "accepted": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "peak_state": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "read": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "rejected": {
+              "additionalProperties": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "type": "object"
+            }
+          },
+          "required": [
+            "read",
+            "accepted",
+            "rejected",
+            "peak_state"
+          ],
+          "type": "object"
+        },
+        "findings": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "company": {
+                "type": "string"
+              },
+              "evidence": {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 4,
+                "minItems": 2,
+                "type": "array"
+              },
+              "id": {
+                "type": "string"
+              },
+              "key": {
+                "type": "string"
+              },
+              "rule": {
+                "enum": [
+                  "failed_logins_then_writeoff",
+                  "repeated_writeoffs"
+                ]
+              },
+              "time": {
+                "format": "date-time",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "rule",
+              "key",
+              "company",
+              "time",
+              "evidence"
+            ],
+            "type": "object"
+          },
+          "maxItems": 100000,
+          "type": "array"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "complete",
+            "partial"
+          ]
+        },
+        "version": {
+          "const": 1
+        }
+      },
+      "required": [
+        "version",
+        "status",
+        "counters",
+        "findings"
+      ],
+      "type": "object"
+    }
+  },
+  "write_draft": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "content": {
+          "maxLength": 8192,
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "path": {
+          "maxLength": 240,
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "content",
+        "evidence"
+      ],
+      "type": "object"
+    },
+    "output": {
+      "properties": {
+        "changes": {
+          "type": "integer"
+        },
+        "digest": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "replayed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "path",
+        "digest",
+        "replayed",
+        "changes"
+      ],
+      "type": "object"
+    }
+  }
+}

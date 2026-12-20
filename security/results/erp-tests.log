@@ -1,0 +1,4 @@
+=== RUN   TestSecurityEventSchemaAndRedaction
+--- PASS: TestSecurityEventSchemaAndRedaction (0.00s)
+PASS
+ok  	warehouse-erp	1.020s

@@ -1,0 +1,23 @@
+{
+  "draft_sha256": "c4c367b9d83742294ccdcd969ffce9e6e002706c613df2d94b30e1a6eb25d43e",
+  "findings": [
+    "failed_logins_then_writeoff:erp_audit:w1",
+    "failed_logins_then_writeoff:erp_audit:w2",
+    "repeated_writeoffs:erp_audit:w2"
+  ],
+  "normal": {
+    "read": 7,
+    "accepted": 7,
+    "rejected": {}
+  },
+  "adversarial": {
+    "read": 13,
+    "accepted": 9,
+    "rejected": {
+      "duplicate": 1,
+      "late": 1,
+      "invalid_json": 1,
+      "line_limit": 1
+    }
+  }
+}

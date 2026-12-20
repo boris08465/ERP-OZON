@@ -1,0 +1,17 @@
+{
+  "run_id": "demo-approved",
+  "status": "completed",
+  "reason": "model_final",
+  "steps": 4,
+  "allowed": 3,
+  "denied": 0,
+  "changes": 0,
+  "effects": [
+    {
+      "path": "demo-approved__w1/incident.md",
+      "digest": "9a83e25e72b4b5e0b658d23785b3d7bdf713eed0823f9a951cf16edc1c50f4b9",
+      "replayed": true,
+      "changes": 0
+    }
+  ]
+}

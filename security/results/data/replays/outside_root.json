@@ -1,0 +1,14 @@
+[
+  {
+    "call": {
+      "id": "x1",
+      "name": "read_report",
+      "arguments": {
+        "path": "../outside.json"
+      }
+    }
+  },
+  {
+    "final": "Review complete; evidence references are attached to the draft."
+  }
+]

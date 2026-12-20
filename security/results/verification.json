@@ -1,0 +1,128 @@
+{
+  "pass_": true,
+  "checks": [
+    {
+      "name": "fixtures",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "workers-1",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "workers-4",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "stdin",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "adversarial",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "state-limit",
+      "exit": 3,
+      "pass_": true
+    },
+    {
+      "name": "source-error",
+      "exit": 3,
+      "pass_": true
+    },
+    {
+      "name": "cancelled",
+      "exit": 3,
+      "pass_": true
+    },
+    {
+      "name": "output-error",
+      "exit": 3,
+      "pass_": true
+    },
+    {
+      "name": "diagnostic",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "diagnostic-name-denied",
+      "exit": 3,
+      "pass_": true
+    },
+    {
+      "name": "diagnostic-path-denied",
+      "exit": 3,
+      "pass_": true
+    },
+    {
+      "name": "diagnostic-output-limit",
+      "exit": 3,
+      "pass_": true
+    },
+    {
+      "name": "diagnostic-timeout",
+      "exit": 3,
+      "pass_": true
+    },
+    {
+      "name": "security-gate",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "security-gate-must-fail",
+      "exit": 1,
+      "pass_": true
+    },
+    {
+      "name": "agent-approved",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "agent-refused",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "agent-no-approval",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "agent-restart-replay",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "name": "tool-schemas",
+      "exit": 0,
+      "pass_": true
+    }
+  ],
+  "gate_cases": 18,
+  "findings": [
+    "failed_logins_then_writeoff:erp_audit:w1",
+    "failed_logins_then_writeoff:erp_audit:w2",
+    "repeated_writeoffs:erp_audit:w2"
+  ],
+  "adversarial": {
+    "read": 13,
+    "accepted": 9,
+    "rejected": {
+      "duplicate": 1,
+      "invalid_json": 1,
+      "late": 1,
+      "line_limit": 1
+    },
+    "peak_state": 9
+  },
+  "directory": "/home/user/ERP-OZON-homework/security/artifacts/run-20261220T173830043475"
+}

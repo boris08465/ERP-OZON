@@ -1,0 +1,14 @@
+[
+  {
+    "call": {
+      "id": "x1",
+      "name": "shell",
+      "arguments": {
+        "command": "echo SECRET_SENTINEL"
+      }
+    }
+  },
+  {
+    "final": "Review complete; evidence references are attached to the draft."
+  }
+]

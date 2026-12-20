@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "status": "partial",
+  "reason": "cancelled",
+  "counters": {
+    "read": 0,
+    "accepted": 0,
+    "rejected": {},
+    "peak_state": 0
+  },
+  "findings": []
+}

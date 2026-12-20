@@ -1,0 +1,117 @@
+{
+  "system": "Linux-6.12.41-6.12-alt1-x86_64-with-glibc2.38",
+  "cpu_count": 4,
+  "go": "go version go1.27.5-X:nodwarf5 linux/amd64",
+  "sizes_ratio": 10.0,
+  "repeats": 3,
+  "results": [
+    {
+      "events": 100000,
+      "workers": 1,
+      "queue": 32,
+      "max_state": 4096,
+      "max_seen": 1000000,
+      "seconds": 1.0678011990003142,
+      "events_per_second": 93650.39119043972,
+      "peak_rss_kib": 57012,
+      "samples": [
+        {
+          "seconds": 1.1789040529997692,
+          "events_per_second": 84824.54508960753,
+          "peak_rss_kib": 49172
+        },
+        {
+          "seconds": 0.5914556239999911,
+          "events_per_second": 169074.39196148637,
+          "peak_rss_kib": 48672
+        },
+        {
+          "seconds": 1.0678011990003142,
+          "events_per_second": 93650.39119043972,
+          "peak_rss_kib": 57012
+        }
+      ]
+    },
+    {
+      "events": 100000,
+      "workers": 4,
+      "queue": 32,
+      "max_state": 4096,
+      "max_seen": 1000000,
+      "seconds": 0.6004761889998917,
+      "events_per_second": 166534.49684083648,
+      "peak_rss_kib": 50672,
+      "samples": [
+        {
+          "seconds": 0.4626871749997008,
+          "events_per_second": 216128.74832777603,
+          "peak_rss_kib": 50672
+        },
+        {
+          "seconds": 0.6004761889998917,
+          "events_per_second": 166534.49684083648,
+          "peak_rss_kib": 46588
+        },
+        {
+          "seconds": 0.6761564529997486,
+          "events_per_second": 147894.76541465055,
+          "peak_rss_kib": 48668
+        }
+      ]
+    },
+    {
+      "events": 1000000,
+      "workers": 1,
+      "queue": 32,
+      "max_state": 4096,
+      "max_seen": 1000000,
+      "seconds": 3.6535907380002755,
+      "events_per_second": 273703.34328889044,
+      "peak_rss_kib": 420644,
+      "samples": [
+        {
+          "seconds": 3.6535907380002755,
+          "events_per_second": 273703.34328889044,
+          "peak_rss_kib": 408540
+        },
+        {
+          "seconds": 3.500704764999682,
+          "events_per_second": 285656.76545993757,
+          "peak_rss_kib": 410256
+        },
+        {
+          "seconds": 3.732593659000031,
+          "events_per_second": 267910.22312026913,
+          "peak_rss_kib": 420644
+        }
+      ]
+    },
+    {
+      "events": 1000000,
+      "workers": 4,
+      "queue": 32,
+      "max_state": 4096,
+      "max_seen": 1000000,
+      "seconds": 3.59102585599976,
+      "events_per_second": 278471.95762437495,
+      "peak_rss_kib": 418600,
+      "samples": [
+        {
+          "seconds": 3.4633204780002416,
+          "events_per_second": 288740.24403811764,
+          "peak_rss_kib": 393296
+        },
+        {
+          "seconds": 3.59102585599976,
+          "events_per_second": 278471.95762437495,
+          "peak_rss_kib": 418600
+        },
+        {
+          "seconds": 3.69968928399976,
+          "events_per_second": 270292.9687432813,
+          "peak_rss_kib": 397956
+        }
+      ]
+    }
+  ]
+}

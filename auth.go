@@ -108,7 +108,7 @@ func (a *app) login(w http.ResponseWriter,r *http.Request){
  var h string
  err:=a.db.QueryRow(ctx,`SELECT id,password_hash FROM users WHERE login=$1`,strings.ToLower(strings.TrimSpace(input.Login))).Scan(&id,&h)
  if err!=nil && !errors.Is(err,pgx.ErrNoRows){fail(w,err);return}
- if !verifyPassword(input.Password,h){fail(w,problem{401,"Неверный логин или пароль"});return}
+ if !verifyPassword(input.Password,h){securityEvent("login_failed",input.Login,0,0);fail(w,problem{401,"Неверный логин или пароль"});return}
  token:=make([]byte,32)
  if _,err=rand.Read(token);err!=nil {fail(w,err);return}
  value:=base64.RawURLEncoding.EncodeToString(token)
